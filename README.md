@@ -1,27 +1,28 @@
 <h1 align="center">💪 SporTakip</h1>
-<p align="center"><b>WhatsApp'tan kalori, makro, su ve antrenman takibi yapan yapay zekâ asistanı</b></p>
+<p align="center"><b>Kalori, makro, su, kilo ve antrenman takibi yapan iOS uygulaması</b></p>
 
 <p align="center">
-  <a href="https://sportakip.tr"><img src="https://img.shields.io/badge/sportakip.tr-canlı-25D366?style=flat-square&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://sportakip.tr"><img src="https://img.shields.io/badge/App_Store-yakında-000000?style=flat-square&logo=apple&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
+  <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Deno-000000?style=flat-square&logo=deno&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 </p>
 
-Kullanıcı uygulama indirmez, form doldurmaz: WhatsApp'a **"2 yumurta 1 dilim ekmek yedim"**, **"5 km koştum 28 dakikada"** ya da **"bench press 4x8 60 kg"** yazar, yemeğinin veya ürün etiketinin fotoğrafını atar, sesli mesaj gönderir. SporTakip kaydı tutar, hedefe göre kalan kaloriyi söyler, antrenmanda bir sonraki ağırlığı önerir ve hafta sonunda rapor gönderir.
+Türk kullanıcılar için kalori, makro, su, kilo, vücut ölçüsü ve antrenman takibi yapan **bağımsız bir iOS uygulaması**. Öğün yazıyla (**"2 yumurta 1 dilim ekmek"**), fotoğrafla, barkodla ya da paket üstündeki besin etiketiyle eklenir; uygulama hedefe göre kalan kaloriyi, haftalık gidişatı ve antrenmanda bir sonraki ağırlığı gösterir.
 
-🌐 **Canlı:** [sportakip.tr](https://sportakip.tr) · 🔐 [Gizlilik ve KVKK](https://sportakip.tr/gizlilik/)
+🌐 [sportakip.tr](https://sportakip.tr) · 🔐 [Gizlilik ve KVKK](https://sportakip.tr/gizlilik/)
 
-> ℹ️ Bu depodaki kod, projenin **Ekim 2026 başındaki** anlık görüntüsüdür. Ürün aktif olarak geliştiriliyor; güncel kaynak kod özel bir depoda tutuluyor. Aşağıdaki açıklamalar ürünün güncel halini anlatır.
+> ℹ️ **Durum (Aralık 2026):** SporTakip Ağustos–Kasım 2026 arasında bir **WhatsApp asistanı** olarak yayındaydı. Kasım sonunda bot kapatıldı ve ürün, aynı sunucu altyapısını kullanan bağımsız bir **SwiftUI uygulamasına** dönüştü. Uygulama App Store'da yayınlanmak üzere hazırlanıyor; Android sonra gelecek. Bu depodaki kod, bot döneminin **Ekim 2026 başındaki** anlık görüntüsüdür; güncel kaynak kod özel bir depoda tutuluyor.
 
 ## Son güncellemeler
 
-- **Kasım 2026:** "Her zamanki kahvaltım" gibi tek mesajla alışkanlık öğünü kaydı; `geri al` komutu; WhatsApp Flows ile uygulama içi kayıt formu; hedefleri bozmayan "hafif gün"; paylaşılabilir ilerleme kartı; besin değerlerinde kaynak etiketi ve fotoğraf analizinde saat bağlamı; elle girilen hedefin korunması ve "hedeflerimi yeniden hesapla"; tanıtım sitesinde 37 sayfalık Türk yemekleri kalori rehberi; kapsamlı güvenlik denetimi ve düzeltmeleri (ödeme eşleştirme, atomik sayaçlar, acil durdurma anahtarı, kendi sunucusundan yazı tipleri ve çerçeve koruması)
+- **Kasım 2026 (ilk yarı, WhatsApp botu):** "Her zamanki kahvaltım" gibi tek mesajla alışkanlık öğünü kaydı; `geri al` komutu; WhatsApp Flows ile uygulama içi kayıt formu; hedefleri bozmayan "hafif gün"; paylaşılabilir ilerleme kartı; besin değerlerinde kaynak etiketi ve fotoğraf analizinde saat bağlamı; elle girilen hedefin korunması ve "hedeflerimi yeniden hesapla"; tanıtım sitesinde 37 sayfalık Türk yemekleri kalori rehberi; kapsamlı güvenlik denetimi ve düzeltmeleri (ödeme eşleştirme, atomik sayaçlar, acil durdurma anahtarı, kendi sunucusundan yazı tipleri ve çerçeve koruması)
+- **Kasım 2026 sonu (iOS uygulaması):** SwiftUI ile tüm ekranlar (giriş, kurulum, Bugün, öğün ekleme, Antrenman, İlerleme, Profil, Premium); e-posta koduyla giriş ve misafir hesabı; JWT doğrulamalı tek uygulama API'si; StoreKit 2 abonelikleri; favoriler ve hızlı ekleme, vücut ölçüleri, haftalık akıllı hedef, 7 günlük yemek planı ve alışveriş listesi; sunucu eylemleri, sınırlar ve yetkilendirme için tam sistem testi; Maestro arayüz testleri. WhatsApp botu kapatıldı, sportakip.tr uygulama tanıtım sayfasına çevrildi.
 
 ---
 
@@ -30,6 +31,27 @@ Kullanıcı uygulama indirmez, form doldurmaz: WhatsApp'a **"2 yumurta 1 dilim e
 LLM yalnızca kullanıcının **ne demek istediğini** anlamak için kullanılır: niyet sınıflandırması, besin/hareket adı, miktar, birim, süre, mesafe. Kalori ve makrolar, porsiyon dönüşümleri, hedefler, antrenman ilerlemesi ve kardiyo kalorisi **deterministik TypeScript ve SQL** katmanında hesaplanır. Böylece model hataları hesaplara karışmaz; aynı girdi her zaman aynı sonucu verir. Tahmin içeren değerler (fotoğraf, web araştırması) kullanıcıya açıkça "tahmini" olarak gösterilir.
 
 ## Mimari
+
+```
+iOS uygulaması (SwiftUI)
+  ├─ Supabase Auth: e-postaya gelen tek kullanımlık kod ya da misafir hesabı → JWT
+  └─ POST /functions/v1/app-api  { eylem: "...", ... }
+        │  JWT doğrulanır; kullanıcı kimliği yalnızca jetondan alınır
+        ▼
+Supabase Edge Functions (TypeScript / Deno)
+  ├─ app-api         öğün çözümleme ve kaydı, su, kilo, ölçüler, antrenman, ilerleme, yemek planı, hesap silme
+  ├─ OpenAI          metin ve fotoğrafı yapılandırılmış veriye çevirme, bilinmeyen besini araştırma
+  └─ pg_cron         zamanlanmış işler
+        │
+        ▼
+PostgreSQL (Supabase) ── RLS, CHECK kısıtları, pg_trgm + pgvector besin araması
+GitHub Actions        ── main dalına gelen değişiklikte edge function'ları otomatik dağıtır
+```
+
+**Uygulama:** iOS 17+, SwiftUI, Swift Charts, StoreKit 2, VisionKit (barkod ve etiket), PhotosPicker, Core Motion, UserNotifications, App Intents. Harici paket kullanılmıyor.
+
+<details>
+<summary><b>WhatsApp botu dönemi mimarisi (Ağustos–Kasım 2026)</b></summary>
 
 ```
 WhatsApp Cloud API
@@ -56,7 +78,28 @@ n8n                ── yalnız yan işler: gece yedeği (Google Drive), yöne
 GitHub Actions     ── main dalına gelen değişiklikte etkilenen edge function'ları otomatik dağıtır
 ```
 
-## Özellikler
+</details>
+
+## Özellikler (iOS uygulaması)
+
+**Ücretsiz**
+- Yazıyla öğün ekleme, hızlı ekleme ve favoriler, su ve kilo takibi
+- Haftalık özet, vücut ölçüleri ve yağ oranı, ilerleme fotoğrafı (yalnızca cihazda saklanır)
+- Antrenman analizi ve günün yemek planı
+- Hesap açmadan "Hemen başla" misafir modu; e-posta bağlanınca normal hesaba dönüşür
+
+**Premium**
+- Fotoğrafla öğün ekleme, barkod ve besin etiketi okuma
+- Kilo trendine göre haftalık **akıllı kalori hedefi** (sağlık uyarısı olan kullanıcıda kapalı)
+- 7 günlük yemek planı ve alışveriş listesi, aralıklı oruç
+- Antrenman programları ve ilerleme hedefleri
+
+**Ödeme ve test**
+- Ödeme yalnızca Apple uygulama içi satın alma (StoreKit 2) ile; satın alma kullanıcı hesabına bağlanır ve **Premium'u istemci değil yalnızca sunucu açar**
+- Sunucu eylemleri, plan sınırları, yetkilendirme (IDOR) ve misafir kotası için tam sistem testi; Maestro ile arayüz testleri
+
+<details>
+<summary><b>WhatsApp botu dönemi özellikleri (Ağustos–Kasım 2026)</b></summary>
 
 **Beslenme**
 - Serbest Türkçe metinle öğün ve içecek kaydı; belirsiz öğünde soru sorma ("hangi peynir?"), kayıtlı öğünler, "her zamanki kahvaltım" ile alışkanlık öğünü, kişisel porsiyonlar ("1 kase pilav 250 gram"), düzenleme, silme ve yeni kaydı kısa süre içinde `geri al`
@@ -96,13 +139,16 @@ GitHub Actions     ── main dalına gelen değişiklikte etkilenen edge funct
 - **İşletim:** AES-GCM ile şifrelenmiş gece yedeği, 5 dakikalık sağlık kontrolü, hata ve maliyet alarmları, haftalık yönetici raporu (kayıt hunisi, elde tutma)
 - **KVKK:** açık onay akışı, aydınlatma metni, tek mesajla (`hesabımı sil`) tüm verilerin silinmesi; loglarda kişisel veri tutulmaz
 
+</details>
+
 ## Veritabanı ve güvenlik
 
 - Tüm tablolarda **Row Level Security**; her kullanıcı yalnızca kendi verisine erişir
+- Uygulama tek bir JWT doğrulamalı API ucuyla konuşur; kullanıcı kimliği istek gövdesinden değil jetondan alınır
 - Değer aralıkları CHECK kısıtlarıyla veritabanı seviyesinde korunur
 - `SECURITY DEFINER` fonksiyonlarının çalıştırma yetkisi istemci rollerinden kaldırılmıştır
-- Meta webhook imzası (HMAC-SHA256) doğrulanır; WhatsApp mesaj kimliği üzerinden tekilleştirme; dahili fonksiyonlar yalnızca yetkili anahtarla çağrılabilir
-- Kasım 2026 güvenlik denetimi ve düzeltmeleri: ödeme bildirimi eşleştirmesi, atomik sayaçlar, besin kataloğu bütünlüğü, acil durdurma anahtarı ve CI kontrolleri sıkılaştırıldı
+- Bot döneminde Meta webhook imzası (HMAC-SHA256) doğrulanıyordu; WhatsApp mesaj kimliği üzerinden tekilleştirme; dahili fonksiyonlar yalnızca yetkili anahtarla çağrılabilir
+- Kasım 2026 güvenlik denetimi (bot dönemi) ve düzeltmeleri: ödeme bildirimi eşleştirmesi, atomik sayaçlar, besin kataloğu bütünlüğü, acil durdurma anahtarı ve CI kontrolleri sıkılaştırıldı
 - Tanıtım sitesinde yazı tipleri kendi sunucusundan sunulur (üçüncü taraf font isteği yok); panel sayfaları başka sitelerde çerçeve içine alınamaz
 
 Bu depodaki şema: [`supabase/schema.sql`](supabase/schema.sql)
@@ -112,7 +158,7 @@ Bu depodaki şema: [`supabase/schema.sql`](supabase/schema.sql)
 ```
 supabase/
 ├── functions/
-│   ├── process-message/index.ts   # mesaj işleyici (Ekim 2026 başı sürümü)
+│   ├── process-message/index.ts   # WhatsApp mesaj işleyici (bot dönemi, Ekim 2026 başı)
 │   └── send-reminders/index.ts    # zamanlanmış bildirimler
 └── schema.sql                     # veritabanı şeması
 .env.example                       # gerekli ortam değişkenleri (değerler boş)
